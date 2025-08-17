@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News App</title>
+    <Link rel="stylesheet" href="index.css"></Link>
+</head>
+<body>
+      <nav>
+        <div class="main-nav container flex">
+            <a href="#" onclick="reload()" class="company-logo">
+                <img src="./image/news_7793281.png" alt="erffoa">
+            </a>
+            
+            <div class="nav-link">
+                <ul class="flex">
+                    <li class="hover-link nav-item" id="sports" onclick="onNavItemCick('sports')">Sports</li>
+                    <li class="hover-link nav-item" id="politics" onclick="onNavItemCick('politics')">Politics</li>
+                    <li class="hover-link nav-item" id="Technology" onclick="onNavItemCick('technology')">Technology</li>
+                </ul>
+            </div>
+            <div class="search-bar">
+                <input type="text" class="news-input" id="news-input" placeholder="e.g. Science">
+                <button class="search-button" id="search-button">Search</button>
+            </div>
+        </div>
+      </nav>
+
+        
+      <main>
+         
+           <div class="cards-container container flex" id="cards-container">
+
+           </div>
+
+        <template id="template-news-card">
+             
+            <div class="card">
+                <div class="card-header">
+                    <img src="./image/pexels-picjumbo-com-55570-196655.jpg" alt="news image" id="news-img">
+                </div>
+                <div class="card-content">
+                    <h3 id="news-title" >this is the title</h1>
+                    <h6 class="news-source" id="news-source">end ff;ajfhifj</h6>
+                    <p class="news-desc" id="news-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit, nam illo et laboriosam corporis culpa accusantium explicabo officiis doloremque provident ullam suscipit quaerat consequuntur, quo quam quibusdam quod. Sed, recusandae?</p>
+
+                </div>
+            
+        </div>  
+        </template>
+        
+      </main>
+      <script src="index.js"></script>
+</body>
+</html>
